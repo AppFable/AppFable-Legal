@@ -7,7 +7,7 @@ title: Docx eSign Privacy Policy
 
 Last updated: December 31, 2026
 
-This policy covers the Docx eSign app for Android (com.appfable.esign), made by AppFable. Your documents and signatures are kept on your phone, and AppFable never receives them unless you send them to us yourself. The app shows ads and uses Google services that collect technical and usage information, described below.
+This policy covers the Docx eSign app for Android (com.appfable.esign), made by AppFable. Your documents and signatures are kept on your phone, and AppFable never receives them unless you send them to us yourself. The app shows ads and uses services from Google and RevenueCat that collect technical, usage and purchase information, described below.
 
 ## What stays on your phone
 
@@ -32,13 +32,21 @@ When you sign a document, the app stores the name you entered, the time of signi
 The app uses these Google services. They send information to Google over an encrypted connection. They are not given your documents, your signature or the name you sign with.
 
 * **Google AdMob** shows ads in the app. It collects your IP address, which can be used to estimate your general location, how you use the app and its ads (such as app launches, taps and video views), crash and performance information, and device identifiers, including your advertising ID. It is used to show and measure ads, for analytics and to prevent fraud. See [how AdMob handles data](https://developers.google.com/admob/android/privacy/play-data-disclosure).
-* **Google Analytics for Firebase** shows us how the app is used. It collects screens viewed, sessions, device and app details, an ID for your copy of the app, your advertising ID, and a general location worked out from your IP address.
+* **Google Analytics for Firebase** shows us how the app is used. It collects screens viewed, sessions, purchases made in the app, device and app details, an ID for your copy of the app, your advertising ID, and a general location worked out from your IP address.
 * **Firebase Crashlytics** tells us when the app crashes or has an error. It collects the technical details of the error, the state of the app, device details and an installation ID.
 * **Google ML Kit** scans pages and reads text on your phone. It sends Google device and app information, device or installation identifiers, performance measurements, error codes and technical details such as image size. Google uses these for diagnostics and usage analytics. See [Google's ML Kit disclosure](https://developers.google.com/ml-kit/android-data-disclosure).
 * **Google Fonts** downloads the app's lettering. Google receives your IP address, as happens with any download.
 * **Google Play** installs the app and may show its rating window.
 
 [Google's Privacy Policy](https://policies.google.com/privacy) explains how Google handles this information. See also [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+## Subscriptions
+
+Docx eSign offers optional Premium subscriptions, sold through Google Play. Google Play handles the payment, and AppFable never receives your card or bank details.
+
+We use **RevenueCat** to check and manage subscriptions. It receives your purchase history (such as the plan, the price and the dates of purchase, renewal and cancellation), a random ID it creates for your copy of the app, device and app details, and your IP address, from which your country can be worked out. This is used to unlock Premium, restore purchases and measure sales. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy).
+
+You can cancel at any time in Google Play, under Payments and subscriptions. Uninstalling the app does not cancel a subscription.
 
 ## Ads and your choices
 
@@ -66,7 +74,7 @@ If you email us, we receive your email address and whatever you write or attach.
 
 You can delete any document or saved signature in the app. Uninstalling the app removes everything it stored on the phone. Copies you shared or saved elsewhere, and phone backups, are not affected.
 
-Information already sent to Google is kept for the periods set by Google and our settings in its services. To ask us about it or request deletion, email us at the address below.
+Information already sent to Google or RevenueCat is kept for the periods they set and according to our settings in their services. To ask us about it or request deletion, email us at the address below.
 
 ## Children
 
